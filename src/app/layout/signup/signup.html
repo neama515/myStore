@@ -1,0 +1,36 @@
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="card shadow-lg border-0 w-100" style="max-width: 450px; border-radius: 15px;">
+
+    <div class="card-body p-4">
+
+      <h3 class="text-center fw-bold mb-4">Create Account</h3>
+
+      <form [formGroup]="signup" (ngSubmit)="onSubmit()">
+
+        <div class="mb-3">
+          <label class="form-label">Name</label>
+          <input type="text" class="form-control form-control-lg" formControlName="name" placeholder="Enter your name">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control form-control-lg" formControlName="email"
+            placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control form-control-lg" formControlName="password"
+            placeholder="Enter password">
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100 btn-lg rounded-pill">
+          Sign Up
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>

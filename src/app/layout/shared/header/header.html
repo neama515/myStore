@@ -1,0 +1,62 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" routerLink="home">
+      MyStore
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-2">
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="home" routerLinkActive="active">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="products" routerLinkActive="active">Products</a>
+        </li>
+
+      </ul>
+
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-2">
+
+        @if(userName!=''){
+
+        <li class="nav-item">
+          <span class="navbar-text text-white">
+            Welcome, {{userName}}
+          </span>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="account" routerLinkActive="active">Account</a>
+        </li>
+
+        <li class="nav-item">
+          <button class="btn btn-outline-light btn-sm" (click)="logout()">
+            Logout
+          </button>
+        </li>
+
+        }@else{
+
+        <li class="nav-item">
+          <a class="btn btn-outline-light btn-sm" routerLink="login">Login</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-primary btn-sm" routerLink="signup">Sign Up</a>
+        </li>
+
+        }
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
